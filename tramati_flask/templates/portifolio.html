@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='portifolio.css') }}">
+    <title>Portfólio - Tramati</title>
+</head>
+<body>
+    <header>
+        <h2>Tramati</h2>
+    </header>
+
+    <nav>
+        <a href="/">Início</a>
+        <a href="/sobre">Sobre</a>
+        <a href="/servicos">Serviços</a>
+        <a href="/portifolio">Portfólio</a>
+        <a href="/equipe">Equipe</a>
+        <a href="/contato">Contato</a>
+    </nav>
+
+    <main>
+        <h1>Nosso Portfólio</h1>
+        <p>Confira alguns dos projetos mobile desenvolvidos pela Tramati.</p>
+
+        <div class="cards">
+            <div class="card">
+                <img src="{{ url_for('static', filename='img/Captura de tela 2026-04-08 164747.png') }}" alt="Projeto FinUp">
+                <h3>1. FinUp</h3>
+                <p><strong>Banco Digital &amp; Gestão Financeira.</strong> Apps nativos com biometria, criptografia ponta a ponta e Pix instantâneo.</p>
+                <p><strong>Tecnologias:</strong> Swift, Kotlin, Node.js, AWS.</p>
+                <p><strong>Resultados:</strong> +450 mil downloads em 6 meses e nota 4,9 nas lojas.</p>
+            </div>
+
+            <div class="card">
+                <img src="{{ url_for('static', filename='img/Captura de tela 2026-04-08 164810.png') }}" alt="Projeto RotaViva">
+                <h3>2. RotaViva</h3>
+                <p><strong>Logística e Rastreamento.</strong> Arquitetura offline-first com sincronização automática e roteirização por GPS.</p>
+                <p><strong>Tecnologias:</strong> Flutter, SQLite, GraphQL, Google Maps API.</p>
+                <p><strong>Resultados:</strong> Redução de 38% no tempo médio de entrega.</p>
+            </div>
+
+            <div class="card">
+                <img src="{{ url_for('static', filename='img/aplicativos-moveis-para-empresas.webp') }}" alt="Projeto Vitalis">
+                <h3>3. Vitalis</h3>
+                <p><strong>Telemedicina e Saúde.</strong> Videochamadas estáveis com integração ao Apple Health, Google Fit e prontuário criptografado.</p>
+                <p><strong>Tecnologias:</strong> React Native, WebRTC, Python, PostgreSQL.</p>
+                <p><strong>Resultados:</strong> +120 mil teleconsultas e 65% mais adesão aos tratamentos.</p>
+            </div>
+
+            <div class="card">
+                <img src="{{ url_for('static', filename='img/Logo principal.png') }}" alt="Projeto ComandaJá">
+                <h3>4. ComandaJá</h3>
+                <p><strong>Delivery e Autoatendimento.</strong> App próprio, totens, carteira digital e painel de cozinha com latência menor que 1s.</p>
+                <p><strong>Tecnologias:</strong> Kotlin, SwiftUI, Firebase, Docker.</p>
+                <p><strong>Resultados:</strong> +27% no ticket médio e 40% menos filas no almoço.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; {{ anoAtual }} Tramati - Todos os direitos reservados</p>
+    </footer>
+</body>
+</html>

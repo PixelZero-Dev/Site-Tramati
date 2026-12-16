@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='equipe.css') }}">
+    <title>Nossa Equipe - Tramati</title>
+</head>
+<body>
+    <header>
+        <h2>Tramati</h2>
+    </header>
+
+    <nav>
+        <a href="/">Início</a>
+        <a href="/sobre">Sobre</a>
+        <a href="/servicos">Serviços</a>
+        <a href="/portifolio">Portfólio</a>
+        <a href="/equipe">Equipe</a>
+        <a href="/contato">Contato</a>
+    </nav>
+
+    <main>
+        <h1>Conheça Nossa Equipe</h1>
+        <p>
+            Somos um time multidisciplinar apaixonado por transformar ideias complexas em
+            experiências mobile fluidas, escaláveis e intuitivas.
+        </p>
+
+        <!-- Confira o nome completo do arquivo photo-1522071820081-... na sua pasta static/img -->
+        <img class="banner" src="{{ url_for('static', filename='img/photo-1522071820081-009f0129c71c.avif') }}" alt="Equipe Tramati">
+
+        <div class="cards">
+            <div class="card">
+                <h3>Camila Andrade</h3>
+                <p><strong>Head of Mobile &amp; Arquiteta iOS</strong></p>
+                <p>Especialista em ecossistema Apple com 9 anos de experiência criando apps nativos de alta performance.</p>
+                <p><strong>Tecnologias:</strong> Swift, SwiftUI, Clean Arch</p>
+            </div>
+
+            <div class="card">
+                <h3>Rafael Mendes</h3>
+                <p><strong>Tech Lead Android &amp; Cross-Platform</strong></p>
+                <p>Focado em arquitetura escalável e integração offline-first para rodar com perfeição em qualquer dispositivo.</p>
+                <p><strong>Tecnologias:</strong> Kotlin, Flutter, Jetpack Compose</p>
+            </div>
+
+            <div class="card">
+                <h3>Juliana Costa</h3>
+                <p><strong>Lead Product Designer (UI/UX)</strong></p>
+                <p>Traduz necessidades de negócio em interfaces centradas no usuário seguindo Material Design e Human Interface.</p>
+                <p><strong>Tecnologias:</strong> Figma, Design Systems, Prototipagem</p>
+            </div>
+
+            <div class="card">
+                <h3>Lucas Ferreira</h3>
+                <p><strong>Engenheiro de Backend &amp; Cloud</strong></p>
+                <p>Constrói APIs resilientes, microsserviços e infraestrutura em nuvem para milhões de requisições simultâneas.</p>
+                <p><strong>Tecnologias:</strong> Node.js, AWS, GraphQL</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; {{ anoAtual }} Tramati - Todos os direitos reservados</p>
+    </footer>
+</body>
+</html>

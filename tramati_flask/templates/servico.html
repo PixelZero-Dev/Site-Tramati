@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='servico.css') }}">
+    <title>Serviços - Tramati</title>
+</head>
+<body>
+    <header>
+        <h2>Tramati</h2>
+    </header>
+
+    <nav>
+        <a href="/">Início</a>
+        <a href="/sobre">Sobre</a>
+        <a href="/servicos">Serviços</a>
+        <a href="/portifolio">Portfólio</a>
+        <a href="/equipe">Equipe</a>
+        <a href="/contato">Contato</a>
+    </nav>
+
+    <main>
+        <h1>Nossos Serviços</h1>
+        <p>Soluções completas em tecnologia mobile, do planejamento até a publicação nas lojas.</p>
+
+        <img class="banner" src="{{ url_for('static', filename='img/aplicativos-moveis-para-empresas.webp') }}" alt="Aplicativos móveis para empresas">
+
+        <div class="cards">
+            <div class="card">
+                <h3>Apps Nativos (iOS e Android)</h3>
+                <p>Desenvolvimento em Swift e Kotlin focado em máxima performance, segurança e aproveitamento total dos recursos do dispositivo.</p>
+            </div>
+            <div class="card">
+                <h3>Apps Multiplataforma</h3>
+                <p>Construção ágil com Flutter e React Native para lançar seu aplicativo em Android e iOS com menor custo e manutenção unificada.</p>
+            </div>
+            <div class="card">
+                <h3>UI/UX Design &amp; Cloud</h3>
+                <p>Prototipagem no Figma, design systems sob medida e APIs escaláveis em nuvem prontas para milhares de usuários simultâneos.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; {{ anoAtual }} Tramati - Todos os direitos reservados</p>
+    </footer>
+</body>
+</html>

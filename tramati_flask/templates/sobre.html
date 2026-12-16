@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='sobre.css') }}">
+    <title>Sobre - Tramati</title>
+</head>
+<body>
+    <header>
+        <h2>Tramati</h2>
+    </header>
+
+    <nav>
+        <a href="/">Início</a>
+        <a href="/sobre">Sobre</a>
+        <a href="/servicos">Serviços</a>
+        <a href="/portifolio">Portfólio</a>
+        <a href="/equipe">Equipe</a>
+        <a href="/contato">Contato</a>
+    </nav>
+
+    <main>
+        <h1>Sobre a Tramati</h1>
+        <p>
+            A Tramati é uma empresa especializada no desenvolvimento de aplicativos mobile
+            sob medida para startups e grandes empresas. Unimos design centrado no usuário,
+            engenharia sólida e infraestrutura em nuvem para entregar produtos escaláveis.
+        </p>
+
+        <img class="banner" src="{{ url_for('static', filename='img/photo-1519389950473-47ba0277781c.avif') }}" alt="Equipe Tramati desenvolvendo soluções digitais">
+
+        <div class="cards">
+            <div class="card">
+                <h3>Missão</h3>
+                <p>Criar aplicativos mobile confiáveis que simplifiquem o dia a dia das pessoas e gerem resultados reais para os clientes.</p>
+            </div>
+            <div class="card">
+                <h3>Visão</h3>
+                <p>Ser referência nacional em engenharia mobile, inovação contínua e excelência em experiência do usuário.</p>
+            </div>
+            <div class="card">
+                <h3>Valores</h3>
+                <p>Transparência, qualidade de código, segurança da informação e foco total nas necessidades de cada projeto.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; {{ anoAtual }} Tramati - Todos os direitos reservados</p>
+    </footer>
+</body>
+</html>

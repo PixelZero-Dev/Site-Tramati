@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+    <title>Tramati - Início</title>
+</head>
+<body>
+    <header>
+        <h2>Tramati</h2>
+    </header>
+
+    <nav>
+        <a href="/">Início</a>
+        <a href="/sobre">Sobre</a>
+        <a href="/servicos">Serviços</a>
+        <a href="/portifolio">Portfólio</a>
+        <a href="/equipe">Equipe</a>
+        <a href="/contato">Contato</a>
+    </nav>
+
+    <main>
+        <h1>Boas-vindas à Tramati</h1>
+        <p>Transformamos ideias em aplicativos mobile rápidos, seguros e intuitivos.</p>
+        <img class="banner" src="{{ url_for('static', filename='img/Logo principal.png') }}" alt="Logo da Empresa Tramati">
+        <p>Conheça nossa equipe, nossos serviços e os projetos que já colocamos no ar.</p>
+    </main>
+
+    <footer>
+        <p>&copy; {{ anoAtual }} Tramati - Todos os direitos reservados</p>
+    </footer>
+</body>
+</html>

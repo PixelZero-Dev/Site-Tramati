@@ -5,7 +5,7 @@ app = Flask(__name__)
 
 @app.context_processor
 def atualizar_data():
-    return { 'anoAtual': datatime.now().year}
+    return {'anoAtual': datetime.now().year}
 
 @app.route('/')
 def index():
@@ -31,5 +31,5 @@ def contato():
 def sobre():
     return render_template('sobre.html')
 
-if __name__ == '__main__':
+if __name__== '__main__':
     app.run(debug=True)
